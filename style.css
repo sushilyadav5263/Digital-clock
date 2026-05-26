@@ -1,0 +1,95 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: cursive;
+}
+body{
+    height: 99.8%;
+    width: 99.9%;
+}
+.nav-head{
+height: 90px;
+width: 100%;
+border: 2px solid black;
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color: black;
+
+
+}
+.nav-logo{
+    height: 80px;
+    width: 150px;
+    background-image: url(logo.png);
+    background-size: cover;
+    margin-left: 70px;
+    margin-bottom: 50px;
+   
+   
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-right: 200px;
+}
+li{
+    list-style: none;
+    color: white;
+}
+.nav-main{
+    height: 730px;
+    width: 100%;
+    background: linear-gradient(135deg, #08245c,#0f3a8c,#5b1f99);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    height: 500px;
+    width: 1000px;
+     background: linear-gradient(135deg,#0b2a6b,#081863,#5d19c4);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+.nav-st{
+    font-size: 30px;
+}
+.box p{
+    color: white;
+    margin-bottom: 30px
+}
+
+.clock{
+    font-size: 60px;
+    color: white;
+}
+.box a{
+    font-size: 20px;
+    margin-left: 20px;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.nav-last{
+    height: 82px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
